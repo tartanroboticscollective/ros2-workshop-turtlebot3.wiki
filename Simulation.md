@@ -1,4 +1,4 @@
-Simulation: teleoperation, mapping, and navigation
+# Simulation: teleoperation, mapping, and navigation
 
 This guide covers the scripts in `1_simulation/`. They run a TurtleBot3 Gazebo session in Docker and arrange its terminals in tmux.
 
