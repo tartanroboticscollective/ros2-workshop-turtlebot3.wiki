@@ -2,6 +2,7 @@
 
 This guide covers the scripts in `1_simulation/`. They run a TurtleBot3 Gazebo session in Docker and arrange its terminals in tmux.
 
+![3D Sim Teleop](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/raw/readme-overview-setup/media/test_2.gif)
 
 ## Launch Simulations
 
