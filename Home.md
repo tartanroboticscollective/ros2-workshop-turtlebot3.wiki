@@ -1,3 +1,4 @@
+![ROS101](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/readme-overview-setup/media/banner_ros101.png)
 # ROS 2 Workshop TurtleBot3 Wiki
 
 ### Use this page to guide yourself through the workshop ROS 101!
