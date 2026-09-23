@@ -22,7 +22,7 @@
 | How to Run| #TODO|
 | First Steps| #TODO|
 | [Simulation](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/wiki/Simulation) | Run TurtleBot3 in Gazebo, teleoperate it, build a map, then load that map in Navigation2. |
-| [AprilTag-Simulation](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/wiki/SimulationAprilTag-Simulation) | Build and run the custom AprilTag Gazebo world, robot camera, navigation stack, and AprilTag detector. |
+| [AprilTag-Simulation](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/wiki/AprilTag%E2%80%90Simulation) | Build and run the custom AprilTag Gazebo world, robot camera, navigation stack, and AprilTag detector. |
 |Real Robot| #TODO|
 
 ## Suggested path
