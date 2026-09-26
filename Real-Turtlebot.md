@@ -1,0 +1,1 @@
+TODO - Write about rostopic bw comparison between raw and raw/compressed
