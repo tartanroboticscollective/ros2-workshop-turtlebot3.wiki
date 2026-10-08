@@ -6,6 +6,8 @@ It is a Terminal Multiplexer (hence the name), and it is an extremely useful too
 
 You can find more in the official website [tmux.app](https://tmux.app/)
 
+*Full Disclosure:* You don't *need* Tmux to run ROS2. But it helps significantly when you are running many different components in many different terminals!
+
 ## Setup with our script
 
 [Our automatic Tmux setup script](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/main/setup/install_tmux.sh) is really simple to use.
