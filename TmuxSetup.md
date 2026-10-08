@@ -1,6 +1,7 @@
 # Tmux Setup instructions
 
 Tmux is a great tool, it allows you to create terminals, within terminals!
+
 It is a Terminal Multiplexer (hence the name), and it is an extremely useful tool for robotics software.
 
 You can find more in the official website [tmux.app](https://tmux.app/)
