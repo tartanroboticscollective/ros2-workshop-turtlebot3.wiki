@@ -15,6 +15,8 @@ More info on the Turtlebot 3 [here](https://docs.robotis.com/docs/systems/turtle
 ### Make sure there is a Turtlebot that has been turned on
 You can tell by the led lights and the spinning lidar atop the turtlebot
 
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/Turtlebot_take_off.gif" width="30%">
+
 ### Connect to your Turtlebot using our script
 
 Inside the repository directory, the folder `3_realturtlebot` contains what we will need, so please go into the folder:
@@ -35,8 +37,9 @@ Finally, to run the script with the target ip:
 This will create a bunch of Tmux panes and start an Rviz window to visualise what the Turtlebot can see.
 
 Which looks a bit disorganised, let's clean it up first by moving the windows around:
-<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_1.png" width="600">
-<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_2.png" width="600">
+
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_1.png" width="45%">
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_2.png" width="45%">
 
 Aaah, much better! Now, we can see 2 main windows:
 - `RViz`: Main ROS Visualiser (Thus the name), converting 0s and 1s into 2d/3d data that our eyes can parse as useful info
@@ -46,8 +49,8 @@ Aaah, much better! Now, we can see 2 main windows:
 
 You can interact with the rqt GUI by clicking on the main top menu:
 
-<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_graph.gif" width="600">
-<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_tf_tree.gif" width="600">
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_graph.gif" width="45%">
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_tf_tree.gif" width="45%">
 
 ## What is going on
 
