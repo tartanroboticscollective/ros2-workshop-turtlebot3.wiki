@@ -32,22 +32,22 @@ Finally, to run the script with the target ip:
 
 ### Cleanup your windows
 
-This will create a bunch of Tmux panes and start an Rviz window to visualise what the Turtlebot can see:
-![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_1.png)
+This will create a bunch of Tmux panes and start an Rviz window to visualise what the Turtlebot can see.
 
 Which looks a bit disorganised, let's clean it up first by moving the windows around:
-![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_2.png)
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_1.png" width="600">
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_2.png" width="600">
 
 Aaah, much better! Now, we can see 2 main windows:
-- RViz: Main ROS Visualiser (Thus the name), converting 0s and 1s into 2d/3d data that our eyes can parse as useful info
-- rqt: Main GUI for plugin-based ROS introspection. It has many, many useful bits, but today we will be exploring:
-  - rqt_graph: Shows the ROS network, i.e. ROS nodes, topics, and how they are all connected to each other
-  - rqt_tf_tree: Shows the TF tree, i.e. the hierarchical tree of Transformation Frames and how they are all connected to each other
+- `RViz`: Main ROS Visualiser (Thus the name), converting 0s and 1s into 2d/3d data that our eyes can parse as useful info
+- `rqt`: Main GUI for plugin-based ROS introspection. It has many, many useful bits, but today we will be exploring:
+  - `rqt_graph`: Shows the ROS network, i.e. ROS nodes, topics, and how they are all connected to each other
+  - `rqt_tf_tree`: Shows the TF tree, i.e. the hierarchical tree of Transformation Frames and how they are all connected to each other
 
 You can interact with the rqt GUI by clicking on the main top menu:
-![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_graph.gif)
 
-![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_tf_tree.gif)
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_graph.gif" width="600">
+<img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_tf_tree.gif" width="600">
 
 ## What is going on
 
