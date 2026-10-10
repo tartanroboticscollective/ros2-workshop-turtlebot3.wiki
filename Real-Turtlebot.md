@@ -2,7 +2,7 @@
 
 In this section, we'll explore some of the differences between simulated and real world robots.
 
-For this, we will be using a real Turtlebot3. There are two models, the Burger and the Waffle. They look somewhat as they sound!
+For this, we will be using a real TurtleBot3. There are two models, the Burger and the Waffle. They look somewhat like you would expect!
 
 ![Turtlebot3 Models](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot3_models.webp)
 
@@ -55,6 +55,8 @@ You can interact with the rqt GUI by clicking on the main top menu:
 ## What is going on
 
 Well. Many things!
+1. Both the turtlebot and your computer are running a Zenoh ROS2 router.
+2. TODO
 
 ## TF Tree
 
