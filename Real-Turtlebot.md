@@ -30,6 +30,8 @@ Finally, to run the script with the target ip:
 ./start_realteleop.sh -ip 192.168.1.XX
 ```
 
+### Cleanup your windows
+
 This will create a bunch of Tmux panes and start an Rviz window to visualise what the Turtlebot can see:
 ![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_rqt_rviz_1.png)
 
@@ -46,3 +48,11 @@ You can interact with the rqt GUI by clicking on the main top menu:
 ![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_graph.gif)
 
 ![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/open_rqt_tf_tree.gif)
+
+## What is going on
+
+Well. Many things!
+
+## TF Tree
+
+![alt](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/turtlebot_apriltag_tf-tree.png)
