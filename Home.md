@@ -18,7 +18,7 @@
 2. Follow [[Simulation & AprilTags|Simulation & AprilTags]] to launch the separate custom world and detect its tags.
 3. Follow [[Real Turtlebot|Real Turtlebot]] to launch the separate custom world and detect its tags.
 
-The two launchers use the same tmux session and Docker container names. Stop one session before starting the other.
+The scripts use the same Tmux session and Docker container names. Please stop a running session before starting another.
 
 ## Requirements
 
