@@ -71,7 +71,7 @@ The script:
 - Runs TurtleSim, a 2D simulator of a turtle robot!
 
 If you see something like this, congratulations! You are ready to go!
-![2D Turtlesim](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/update-documentation-prettify/media/ROS101_2dturtlesim.png)
+![2D Turtlesim](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/main/media/ROS101_2dturtlesim.png)
 
 If not, don't worry. We will help you fix any issues at the start of the workshop.
 
@@ -79,4 +79,4 @@ If you do have time and want to breeze through the workshop material, feel free 
 
 **If and only if** you used our Tmux setup script, you will also have an enhanced Tmux configuration enabling mouse support, and you will be able to use these short-cuts:
 
-![Tmux Cheat Sheet](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/update-documentation-prettify/media/tmux_cheatsheet_ROS101.jpg)
+![Tmux Cheat Sheet](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/main/media/tmux_cheatsheet_ROS101.jpg)
