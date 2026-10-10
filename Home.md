@@ -22,13 +22,15 @@ The scripts use the same Tmux session and Docker container names. Please stop a 
 
 ## Requirements
 
-- Ubuntu laptop
-- [Tmux](https://tmux.app/#install)
-- [Docker](https://docs.docker.com/desktop/#next-steps)
+:computer: Ubuntu laptop
+
+:pager: [Tmux](https://tmux.app/#install)
+
+:whale2: [Docker](https://docs.docker.com/desktop/#next-steps)
 
 Please ensure you have a working Linux laptop with both Tmux and Docker installed (Tested on Ubuntu).
 
-If possible, please clone this repository and run one of our scripts to ensure you have pulled the docker image before you arrive!
+If possible, <u>**please clone this repository and run one of our scripts to ensure you have pulled the docker image before you arrive!**</u>
 
 ### Setup Instructions
 
