@@ -12,8 +12,8 @@ More info on the Turtlebot 3 [here](https://docs.robotis.com/docs/systems/turtle
 
 ## First steps
 
-### Make sure there is a Turtlebot that has been turned on
-You can tell by the led lights and the spinning lidar atop the turtlebot
+### Make sure your Turtlebot has been turned on
+You can tell by the pretty led lights and the spinning lidar atop the turtlebot
 
 <img src="https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/real-turtlebot-docs/media/Turtlebot_take_off.gif" width="30%">
 
