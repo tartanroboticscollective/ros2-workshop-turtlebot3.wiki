@@ -12,6 +12,7 @@ More about ROS2 (_Ignore the older documentation warning, the commands work and 
   - [ROS2 Parameters](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Parameters/Understanding-ROS2-Parameters.html): Special Service server handling all Node configurations (and live re-configuration, neat!)
   - [ROS2 Actions](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Actions/Understanding-ROS2-Actions.html): _ADVANCED_ - Combination of Topics and Services for multi-stage robotics software.
 Best of both worlds!
+- [RViz](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html): Main ROS Visualiser, converts robot-data output into human-eye input.
 
 
 
