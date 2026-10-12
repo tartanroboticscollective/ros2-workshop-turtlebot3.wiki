@@ -1,5 +1,5 @@
 # [[Home]]
-# [[Setup]]
+# [Setup](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/wiki#setup)
 - [[Tmux Setup]]
 - [[Docker Setup]]
 
