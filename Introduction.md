@@ -8,8 +8,9 @@ More about ROS2 (<u>Ignore the end-of-life warnings, the commands still work and
 - [ROS2 Nodes](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html): The core software components of ROS2
 - [ROS2 Topics](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html): Asynchronous one-way communication in ROS2 via Publisher->Subscriber
 - [ROS2 Services](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Services/Understanding-ROS2-Services.html): Synchronous two-way communivation in ROS2 via Service Server<>Client
-- [ROS2 Parameters](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Parameters/Understanding-ROS2-Parameters.html): Special ROS2 Service server handling all ROS2 node configuration (and live re-configuration, neat!)
-- [ROS2 Actions](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Actions/Understanding-ROS2-Actions.html): _ADVANCED_ - Combination of Topics and Services for multi-stage robotics software. Best of both worlds!
+- [ROS2 Parameters](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Parameters/Understanding-ROS2-Parameters.html): Special Service server handling all Node configurations (and live re-configuration, neat!)
+- [ROS2 Actions](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Actions/Understanding-ROS2-Actions.html): _ADVANCED_ - Combination of Topics and Services for multi-stage robotics software.
+Best of both worlds!
 
 
 
