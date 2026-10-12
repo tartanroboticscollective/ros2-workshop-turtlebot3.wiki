@@ -13,7 +13,7 @@ More about ROS2 (_Ignore the older documentation warning, the commands work and 
   - [ROS2 Actions](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Actions/Understanding-ROS2-Actions.html): _ADVANCED_ - Combination of Topics and Services for multi-stage robotics software.
 Best of both worlds!
 - [RViz](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html): Main ROS Visualiser, converts robot-data output into human-eye input.
-- [Zenoh](https://corsaro.me/zenoh/ros2/): _VERY ADVANCED_ - Zenoh, the latest and greatest ROS2 RMW DDS implementation. If you knew what those acronyms meant, you're in the right place!
+- [Zenoh](https://corsaro.me/zenoh/ros2/): _VERY ADVANCED_ - Zenoh, the latest and greatest ROS2 RMW DDS implementation, and the one we're using. If you knew what those acronyms meant, you're in the right place!
 
 
 TODO:
