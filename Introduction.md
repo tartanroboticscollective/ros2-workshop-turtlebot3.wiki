@@ -2,7 +2,7 @@ We will do this bit **LIVE!**
 
 ***
 
-ROS2 Official Documentation (_Ignore the older documentation warning, the commands work and this is better documentation!_):
+ROS2 Official Documentation (_Ignore the older documentation warning, the commands work and these are better!_):
 - [Turtle2DSim](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Introducing-Turtlesim/Introducing-Turtlesim.html#use-turtlesim): Main 2D simulator with which to test out and learn ROS2
 - [RQT](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Introducing-Turtlesim/Introducing-Turtlesim.html#use-rqt): Handy GUI for introspecting and configuring ROS2 software with many useful plugins
 - [ROS2 Interfaces overview](https://docs.ros.org/en/lyrical/ROS-Framework/Interfaces-Topics-Services-Actions.html): A summary of all ROS2 Interfaces. More details below:
