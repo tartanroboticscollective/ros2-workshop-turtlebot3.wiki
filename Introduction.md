@@ -18,4 +18,3 @@ Best of both worlds!
 
 TODO:
 - Upload presentation after workshop is completed
-- Link to more general information, e.g. [zenoh](https://corsaro.me/zenoh/ros2/)
