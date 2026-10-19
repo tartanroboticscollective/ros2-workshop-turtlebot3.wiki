@@ -37,4 +37,6 @@ cp $(pwd)/tmux.conf $HOME/.tmux.conf
 
 Feel free to inspect our [`.tmux.conf`](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/blob/main/setup/tmux.conf) configuration too, specially if you are learning how Tmux works.
 
+Afterwards, you will be using our much better short-cuts!
 
+![tmux_cheatsheet](https://raw.githubusercontent.com/tartanroboticscollective/ros2-workshop-turtlebot3/main/media/tmux_cheatsheet_ROS101.jpg)
