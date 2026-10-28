@@ -16,5 +16,5 @@ Best of both worlds!
 - [Zenoh](https://corsaro.me/zenoh/ros2/): _VERY ADVANCED_ - Zenoh, the latest and greatest ROS2 RMW DDS implementation, and the one we're using. If you knew what those acronyms meant, you're in the right place!
 
 
-TODO:
-- Upload presentation after workshop is completed
+Canva presentation for the workshop:
+https://canva.link/ros101-workshop-rosconuk26
