@@ -2,6 +2,9 @@
 # ROS 2 Workshop TurtleBot3 Wiki
 
 **Use this page to guide yourself through the ROS 101 workshop!**
+
+Presentation slides: https://canva.link/ros101-workshop-rosconuk26
+
 ## Workshop roadmap
 
 | Guide | What it covers |
