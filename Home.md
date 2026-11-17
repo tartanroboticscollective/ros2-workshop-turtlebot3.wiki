@@ -17,11 +17,11 @@
 
 ## Tutorials
 
-1. Follow [[Simulation]] to learn the Docker and tmux workflow, then create a map for the Turtlebot to autonomously navigate!
+1. Follow [[Simulation]] to learn the Pixi/Docker and Tmux workflow, then create a map for the Turtlebot to autonomously navigate!
 2. Follow [[Simulation & AprilTags]] to launch a custom 3D world in Gazebo and use the perception stack in simulation!
 3. Follow [[Real Turtlebot]] to connect to a real robot, and practice all you have learned up to this point!
 
-The scripts use the same Tmux session and Docker container names. Please stop a running session before starting another.
+The scripts use the same Tmux session and Pixi/Docker container names. Please stop a running session before starting another.
 
 ## Setup
 
@@ -29,11 +29,13 @@ The scripts use the same Tmux session and Docker container names. Please stop a 
 
 :pager: [Tmux](https://tmux.app/#install)
 
-:whale2: [Docker](https://docs.docker.com/desktop/#next-steps)
+:package: [Pixi](https://pixi.prefix.dev/latest/installation/) - Main branch
 
-Please ensure you have a working Linux laptop with both Tmux and Docker installed (Tested on Ubuntu).
+:whale2: [Docker](https://docs.docker.com/desktop/#next-steps) - [Docker branch](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/tree/docker)
 
-If possible, <u>**please clone this repository and run one of our scripts to ensure you have pulled the docker image before you arrive!**</u>
+Please ensure you have a working Linux laptop with both Tmux and Pixi or Docker installed (Tested on Ubuntu).
+
+If possible, <u>**please clone this repository and run one of our scripts to ensure you have pulled the pixi/docker files before you arrive!**</u>
 
 ### Setup Instructions
 
@@ -42,14 +44,15 @@ First of all, please clone this repository locally on your machine:
 git clone https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3.git
 ```
 
-Unless you have Tmux and Docker manually installed, we provide convenient setup scripts to install both (For Ubuntu):
+Unless you have Tmux and Pixi/Docker manually installed, we provide convenient setup scripts to install both (For Ubuntu):
 
 - [[Tmux setup]]
+- [[Pixi setup]]
 - [[Docker setup]]
 
 **Warning:** Tested only on Ubuntu
 
-Please follow the instructions above to setup Docker and Tmux automagically.
+Please follow the instructions above to setup Pixi/Docker and Tmux automagically.
 
 <u>Having both tools installed before the workshop will ensure you can follow along without issues.</u>
 
@@ -57,7 +60,7 @@ Please follow the instructions above to setup Docker and Tmux automagically.
 
 Yes! Maybe! Let's find out!
 
-Once you have a Linux (Ubuntu) laptop with both Docker and Tmux setup (with our without our magic scripts), navigate to the main repository folder:
+Once you have a Linux (Ubuntu) laptop with both Pixi/Docker and Tmux setup (with our without our magic scripts), navigate to the main repository folder:
 ```bash
 cd ros2-workshop-turtlebot3
 ```
@@ -72,7 +75,7 @@ Multiple things should happen, don't panic!
 The script:
 
 - Opens a series of panels using Tmux
-- Pulls and runs the latest version of our Docker image (Which includes everything required for this workshop)
+- Pulls and runs the latest version of our Pixi/Docker image (Which includes everything required for this workshop)
 - Runs TurtleSim, a 2D simulator of a turtle robot!
 
 If you see something like this, congratulations! You are ready to go!
@@ -80,7 +83,7 @@ If you see something like this, congratulations! You are ready to go!
 
 If not, don't worry. We will help you fix any issues at the start of the workshop.
 
-If you do have time and want to breeze through the workshop material, feel free to get familiarised with the repository, Docker, and Tmux.
+If you do have time and want to breeze through the workshop material, feel free to get familiarised with the repository, Pixi/Docker, and Tmux.
 
 **If and only if** you used our Tmux setup script, you will also have an enhanced Tmux configuration enabling mouse support, and you will be able to use these short-cuts:
 
