@@ -1,3 +1,5 @@
+**_Main Repo has been ported to Pixi - Only use Docker for the [docker branch](https://github.com/tartanroboticscollective/ros2-workshop-turtlebot3/tree/docker)_**
+
 # Docker Setup instructions
 
 Docker is a fantastic tool: it allows you to run software, independent of hardware. *That's crazy!*
