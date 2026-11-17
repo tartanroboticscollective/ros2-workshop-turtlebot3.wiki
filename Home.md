@@ -3,7 +3,7 @@
 
 **Use this page to guide yourself through the ROS 101 workshop!**
 
-Presentation slides: https://canva.link/ros101-workshop-rosconuk26
+[Presentation Slides](https://canva.link/idlgn55dyyifszx)
 
 ## Workshop roadmap
 
